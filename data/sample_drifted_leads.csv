@@ -1,0 +1,121 @@
+lead_id,inquiry_date,full_name,email,phone,age,days_to_next_batch,inquiry_hour,inquiry_note_length,prior_coding_exp_years,inquiry_channel,course_interest,education_level,work_status,city_tier,preferred_batch,fee_assistance_needed,utm_campaign
+LD-90-1011,2026-12-01,Divya Singh,divya.singh780@outlook.com,+919752408882,28,45,20,21.0,1.4,Paid Social,Data Analytics,Master's,Career Switcher,Tier 2,Weekday Morning,No,campus_drive
+LD-90-1035,2026-12-01,Neha Nair,neha.nair775@yahoo.com,+919395624976,20,14,19,89.0,0.5,Paid Social,Full-Stack Web,Master's,Working Professional,Tier 2,Self-Paced + Mentor,No,career_switch_2026
+LD-90-1051,2026-12-01,Manish Kulkarni,manish.kulkarni150@gmail.com,+919547159472,20,16,8,41.0,1.3,Campus/Webinar,Full-Stack Web,Diploma / Student,Working Professional,Tier 2,Weekday Morning,No,career_switch_2026
+LD-90-1069,2026-12-01,Kavya Bhat,kavya.bhat110@outlook.com,+919125664954,19,17,8,134.0,0.1,Paid Social,Data Analytics,Bachelor's CS/IT,Final-Year Student,Tier 2,Weekend,No,organic_seo
+LD-90-1089,2026-12-01,Tanvi Nair,tanvi.nair953@outlook.com,+919817298450,29,17,11,55.0,3.7,Paid Social,Data Analytics,Diploma / Student,Working Professional,Tier 3,Weekday Morning,Yes,organic_seo
+LD-90-1099,2026-12-01,Varun Rao,varun.rao210@yahoo.com,+919218214512,19,42,16,5.0,0.9,Referral,AI & ML Engineering,Bachelor's CS/IT,Working Professional,Tier 2,Weekend,No,campus_drive
+LD-90-1057,2026-12-02,Karthik Sharma,karthik.sharma419@outlook.com,+919102872473,21,34,8,199.0,1.6,Referral,Cloud & DevOps,Bachelor's Non-CS,Working Professional,Tier 3,Weekday Morning,No,alumni_ref
+LD-90-1059,2026-12-02,Varun Joshi,varun.joshi453@yahoo.com,+919226233762,29,40,19,123.0,0.1,Paid Social,Data Analytics,Bachelor's Non-CS,Fresh Graduate,Tier 1,Weekday Morning,Yes,organic_seo
+LD-90-1060,2026-12-02,Nikhil Bhat,nikhil.bhat472@gmail.com,+919576389385,24,16,16,148.0,2.6,Paid Social,Full-Stack Web,Bachelor's Non-CS,Working Professional,Tier 1,Weekday Evening,No,career_switch_2026
+LD-90-1033,2026-12-03,Varun Patel,varun.patel918@yahoo.com,+919411521152,22,24,14,177.0,1.5,Referral,Cloud & DevOps,Diploma / Student,Working Professional,Tier 3,Weekend,Yes,alumni_ref
+LD-90-1054,2026-12-03,Rohan Verma,rohan.verma285@outlook.com,+919399113816,23,21,17,77.0,0.1,Organic Search,Data Analytics,Bachelor's CS/IT,Final-Year Student,Tier 3,Weekend,Yes,organic_seo
+LD-90-1072,2026-12-03,Vikram Bhat,vikram.bhat164@outlook.com,+919270673818,23,19,8,125.0,1.0,Paid Social,Data Analytics,Diploma / Student,Fresh Graduate,Tier 3,Weekday Evening,Yes,brand_awareness
+LD-90-1080,2026-12-03,Karthik Rao,karthik.rao234@proton.me,+919555393991,18,29,23,5.0,2.4,Referral,Data Analytics,Diploma / Student,Working Professional,Tier 2,Weekday Evening,No,alumni_ref
+LD-90-1087,2026-12-03,Priya Kapoor,priya.kapoor579@yahoo.com,+919944981693,22,26,18,109.0,0.5,Paid Social,Cloud & DevOps,Bachelor's Non-CS,Fresh Graduate,Tier 2,Weekday Evening,No,alumni_ref
+LD-90-1097,2026-12-03,Neha Iyer,neha.iyer19@proton.me,+919873615085,26,45,21,105.0,4.8,Paid Social,Cloud & DevOps,Bachelor's Non-CS,Working Professional,Tier 3,Weekend,Yes,alumni_ref
+LD-90-1116,2026-12-03,Nikhil Patel,nikhil.patel417@outlook.com,+919429838394,21,38,23,66.0,2.8,Organic Search,Full-Stack Web,Bachelor's Non-CS,Working Professional,Tier 1,Weekday Evening,No,campus_drive
+LD-90-1117,2026-12-03,Ananya Kulkarni,ananya.kulkarni918@proton.me,+919461721391,26,10,15,109.0,1.4,Organic Search,Data Analytics,Master's,Final-Year Student,Tier 2,Weekend,No,organic_seo
+LD-90-1118,2026-12-03,Pranav Iyer,pranav.iyer519@proton.me,+919640551303,20,42,19,135.0,1.4,Campus/Webinar,Data Analytics,Bachelor's CS/IT,Working Professional,Tier 3,Weekday Morning,No,alumni_ref
+LD-90-1010,2026-12-04,Test Asdf,rohan.singh472@outlook.com,12345,24,29,21,120.0,0.3,Paid Social,Data Analytics,Master's,Career Switcher,Tier 3,Weekend,No,career_switch_2026
+LD-90-1021,2026-12-04,Pooja Patel,pooja.patel679@proton.me,+919536894565,30,34,14,99.0,0.3,Campus/Webinar,Data Analytics,Bachelor's CS/IT,Final-Year Student,Tier 2,Weekday Morning,No,career_switch_2026
+LD-90-1042,2026-12-04,Siddharth Singh,siddharth.singh373@gmail.com,+919220104193,23,26,20,133.0,1.9,Paid Social,Full-Stack Web,Bachelor's CS/IT,Working Professional,Tier 3,Weekday Evening,Yes,career_switch_2026
+LD-90-1067,2026-12-04,Neha Mehta,neha.mehta77@proton.me,+919891077770,26,41,22,137.0,1.2,Referral,Data Analytics,Diploma / Student,Final-Year Student,Tier 2,Weekend,Yes,career_switch_2026
+LD-90-1076,2026-12-04,Rohan Reddy,rohan.reddy500@outlook.com,+919917589449,30,36,7,205.0,4.7,Paid Social,Data Analytics,Diploma / Student,Working Professional,Tier 2,Weekend,No,career_switch_2026
+LD-90-1077,2026-12-04,Rohan Singh,rohan.singh571@proton.me,+919703583198,21,13,8,22.0,1.2,Paid Social,Data Analytics,Diploma / Student,Fresh Graduate,Tier 2,Weekday Morning,Yes,alumni_ref
+LD-90-1078,2026-12-04,Neha Nair,neha.nair23@yahoo.com,+919815721674,23,38,14,110.0,1.3,Paid Social,Data Analytics,Bachelor's Non-CS,Working Professional,Tier 2,Weekday Morning,No,alumni_ref
+LD-90-1088,2026-12-04,Pooja Kulkarni,pooja.kulkarni949@yahoo.com,+919254540591,28,17,18,123.0,2.1,Referral,Data Analytics,Bachelor's Non-CS,Working Professional,Tier 3,Weekend,Yes,organic_seo
+LD-90-1102,2026-12-04,Ishita Iyer,ishita.iyer941@yahoo.com,+919310402479,30,37,7,54.0,2.9,Organic Search,AI & ML Engineering,Bachelor's Non-CS,Working Professional,Tier 3,Weekend,No,career_switch_2026
+LD-90-1106,2026-12-04,Pranav Iyer,pranav.iyer109@gmail.com,+919547137434,25,13,14,93.0,0.0,Paid Social,Data Analytics,Bachelor's Non-CS,Career Switcher,Tier 3,Weekday Morning,Yes,organic_seo
+LD-90-1022,2026-12-05,Ananya Mehta,ananya.mehta417@proton.me,+919841280193,32,26,20,126.0,0.1,Paid Social,Data Analytics,Bachelor's CS/IT,Fresh Graduate,Tier 3,Self-Paced + Mentor,Yes,organic_seo
+LD-90-1025,2026-12-05,Vikram Mehta,vikram.mehta526@proton.me,+919490441968,25,20,20,83.0,0.1,Referral,AI & ML Engineering,Bachelor's CS/IT,Final-Year Student,Tier 2,Weekday Morning,Yes,organic_seo
+LD-90-1029,2026-12-05,Varun Reddy,varun.reddy772@gmail.com,+919420194871,29,37,11,46.0,1.5,Campus/Webinar,Cloud & DevOps,Bachelor's CS/IT,Fresh Graduate,Tier 2,Weekday Evening,Yes,alumni_ref
+LD-90-1030,2026-12-05,Rohan Das,rohan.das212@outlook.com,+919614963879,20,30,21,137.0,1.1,Campus/Webinar,Data Analytics,Bachelor's CS/IT,Working Professional,Tier 2,Weekday Morning,No,organic_seo
+LD-90-1063,2026-12-05,Neha Kapoor,neha.kapoor976@gmail.com,+919717338622,26,11,22,107.0,1.0,Referral,Data Analytics,Bachelor's CS/IT,Fresh Graduate,Tier 2,Self-Paced + Mentor,Yes,career_switch_2026
+LD-90-1073,2026-12-05,Varun Mehta,varun.mehta426@outlook.com,+919143580024,24,45,22,146.0,0.5,Referral,Data Analytics,Master's,Final-Year Student,Tier 3,Self-Paced + Mentor,No,brand_awareness
+LD-90-1086,2026-12-05,Pooja Iyer,pooja.iyer939@proton.me,+919503480090,31,24,19,109.0,0.1,Organic Search,Data Analytics,Diploma / Student,Fresh Graduate,Tier 1,Weekday Evening,No,alumni_ref
+LD-90-1103,2026-12-05,Aarav Bhat,aarav.bhat644@yahoo.com,+919222983734,18,41,17,96.0,3.0,Organic Search,Data Analytics,Bachelor's CS/IT,Working Professional,Tier 1,Weekend,Yes,organic_seo
+LD-90-1109,2026-12-05,Sneha Verma,sneha.verma559@gmail.com,+919136425975,27,36,13,109.0,0.1,Paid Social,Data Analytics,Bachelor's CS/IT,Fresh Graduate,Tier 2,Weekday Evening,Yes,campus_drive
+LD-90-1112,2026-12-05,Siddharth Patel,siddharth.patel529@yahoo.com,+919800181321,18,31,8,126.0,1.7,Paid Social,Cloud & DevOps,Bachelor's Non-CS,Working Professional,Tier 2,Weekday Morning,Yes,career_switch_2026
+LD-90-1012,2026-12-06,Aditya Mehta,aditya.mehta699@proton.me,+919457737022,26,38,21,,0.1,Campus/Webinar,Full-Stack Web,Bachelor's Non-CS,Final-Year Student,Tier 3,Weekday Morning,Yes,campus_drive
+LD-90-1032,2026-12-06,Tanvi Mehta,tanvi.mehta738@yahoo.com,+919134444814,21,20,9,54.0,1.1,Paid Social,AI & ML Engineering,Diploma / Student,Fresh Graduate,Tier 3,Weekend,Yes,career_switch_2026
+LD-90-1079,2026-12-06,Siddharth Kulkarni,siddharth.kulkarni884@yahoo.com,+919911905113,25,30,11,144.0,0.0,Organic Search,Cloud & DevOps,Bachelor's CS/IT,Career Switcher,Tier 1,Weekday Morning,No,brand_awareness
+LD-90-1084,2026-12-06,Sneha Reddy,sneha.reddy862@outlook.com,+919540263622,23,16,9,70.0,0.3,Paid Social,Data Analytics,Master's,Fresh Graduate,Tier 2,Weekend,No,brand_awareness
+LD-90-1090,2026-12-06,Rohan Nair,rohan.nair921@outlook.com,+919307117453,22,16,11,159.0,0.7,Organic Search,Data Analytics,Bachelor's CS/IT,Final-Year Student,Tier 2,Weekday Morning,Yes,organic_seo
+LD-90-1091,2026-12-06,Varun Joshi,varun.joshi64@gmail.com,+919429616626,28,13,19,131.0,1.3,Paid Social,Data Analytics,Bachelor's Non-CS,Fresh Graduate,Tier 3,Weekend,Yes,career_switch_2026
+LD-90-1002,2026-12-07,Rahul Kulkarni,rahul.kulkarni300@proton.me,+919127414545,18,24,7,79.0,6.5,Paid Social,Data Analytics,Bachelor's Non-CS,Working Professional,Tier 2,Weekend,Yes,campus_drive
+LD-90-1003,2026-12-07,Aditya Gupta,aditya.gupta306@proton.me,+919299776141,11,41,20,58.0,0.7,Paid Social,Data Analytics,Diploma / Student,Career Switcher,Tier 3,Weekday Evening,No,career_switch_2026
+LD-90-1004,2026-12-07,Kavya Bhat,kavya.bhat20@outlook.com,+919368616895,26,25,8,61.0,5.7,Referral,AI & ML Engineering,Bachelor's Non-CS,Working Professional,Tier 2,Weekend,No,organic_seo
+LD-90-1024,2026-12-07,Pranav Rao,pranav.rao563@gmail.com,+919743740480,26,38,11,79.0,2.4,Organic Search,Cloud & DevOps,Diploma / Student,Working Professional,Tier 3,Weekend,Yes,campus_drive
+LD-90-1028,2026-12-07,Rohan Patel,rohan.patel67@proton.me,+919877181767,24,20,22,96.0,0.9,Organic Search,Data Analytics,Bachelor's Non-CS,Fresh Graduate,Tier 2,Weekend,Yes,career_switch_2026
+LD-90-1064,2026-12-07,Varun Gupta,varun.gupta739@proton.me,+919218055997,29,34,12,108.0,0.5,Campus/Webinar,Data Analytics,Bachelor's CS/IT,Career Switcher,Tier 3,Weekend,No,campus_drive
+LD-90-1074,2026-12-07,Divya Kapoor,divya.kapoor911@yahoo.com,+919939144639,27,37,21,93.0,2.3,Paid Social,Cloud & DevOps,Bachelor's CS/IT,Fresh Graduate,Tier 2,Weekend,Yes,organic_seo
+LD-90-1075,2026-12-07,Neha Patel,neha.patel150@proton.me,+919654015165,28,12,13,38.0,0.3,Referral,Full-Stack Web,Bachelor's Non-CS,Fresh Graduate,Tier 2,Weekday Evening,Yes,brand_awareness
+LD-90-1083,2026-12-07,Shreya Iyer,shreya.iyer485@gmail.com,+919507939305,31,33,12,104.0,0.2,Referral,Data Analytics,Bachelor's CS/IT,Fresh Graduate,Tier 2,Weekend,Yes,campus_drive
+LD-90-1110,2026-12-07,Pooja Kapoor,pooja.kapoor379@yahoo.com,+919236439488,29,30,23,123.0,0.1,Paid Social,Cloud & DevOps,Diploma / Student,Final-Year Student,Tier 2,Self-Paced + Mentor,No,career_switch_2026
+LD-90-1119,2026-12-07,Aarav Gupta,aarav.gupta464@yahoo.com,+919739981065,23,23,13,34.0,1.2,Campus/Webinar,Full-Stack Web,Diploma / Student,Working Professional,Tier 1,Weekday Morning,No,organic_seo
+LD-90-1120,2026-12-07,Rahul Reddy,rahul.reddy448@proton.me,+919861998992,24,36,21,83.0,0.8,Campus/Webinar,Data Analytics,Bachelor's Non-CS,Career Switcher,Tier 1,Weekday Morning,Yes,organic_seo
+LD-90-1065,2026-12-08,Shreya Kapoor,shreya.kapoor381@gmail.com,+919904858137,25,22,9,144.0,0.2,Paid Social,AI & ML Engineering,Bachelor's CS/IT,Final-Year Student,Tier 1,Weekday Evening,Yes,career_switch_2026
+LD-90-1070,2026-12-08,Karthik Kapoor,karthik.kapoor655@proton.me,+919833704698,24,45,16,25.0,0.7,Referral,Full-Stack Web,Diploma / Student,Final-Year Student,Tier 3,Weekday Evening,Yes,career_switch_2026
+LD-90-1101,2026-12-08,Kavya Joshi,kavya.joshi204@outlook.com,+919970838516,24,25,11,130.0,3.2,Paid Social,Full-Stack Web,Bachelor's Non-CS,Working Professional,Tier 3,Weekday Evening,Yes,organic_seo
+LD-90-1114,2026-12-08,Riya Mehta,riya.mehta666@yahoo.com,+919449072143,27,35,18,118.0,0.9,Campus/Webinar,Data Analytics,Diploma / Student,Fresh Graduate,Tier 3,Weekday Morning,Yes,organic_seo
+LD-90-1017,2026-12-09,Pooja Rao,pooja.rao214@proton.me,+919538448628,25,36,14,18.0,0.0,Walk-in,Data Analytics,Bachelor's CS/IT,Final-Year Student,Tier 1,Weekend,Yes,brand_awareness
+LD-90-1034,2026-12-09,Ananya Nair,ananya.nair961@proton.me,+919654094658,26,24,23,109.0,1.2,Paid Social,Data Analytics,Bachelor's Non-CS,Working Professional,Tier 2,Self-Paced + Mentor,No,career_switch_2026
+LD-90-1044,2026-12-09,Rahul Choudhary,rahul.choudhary890@yahoo.com,+919282170178,30,14,22,110.0,0.8,Organic Search,AI & ML Engineering,Master's,Fresh Graduate,Tier 1,Weekend,Yes,campus_drive
+LD-90-1050,2026-12-09,Nikhil Choudhary,nikhil.choudhary875@gmail.com,+919300275555,21,41,23,98.0,0.2,Paid Social,AI & ML Engineering,Bachelor's CS/IT,Fresh Graduate,Tier 3,Weekday Morning,No,career_switch_2026
+LD-90-1098,2026-12-09,Pranav Rao,pranav.rao525@outlook.com,+919963003755,18,22,8,158.0,0.1,Organic Search,Full-Stack Web,Diploma / Student,Career Switcher,Tier 1,Self-Paced + Mentor,No,organic_seo
+LD-90-1001,2026-12-10,Vikram Das,vikram.das986@yahoo.com,+919800413210,34,30,13,80.0,0.3,Paid Social,Data Analytics,Bachelor's CS/IT,Career Switcher,Tier 1,Weekday Evening,Yes,alumni_ref
+LD-90-1009,2026-12-10,Rahul Gupta,rahul.gupta938@outlook.com,+919194765329,31,33,15,109.0,1.0,Organic Search,Data Analytics,Bachelor's Non-CS,Final-Year Student,Tier 3,Weekday Evening,No,brand_awareness
+LD-90-1013,2026-12-10,Shreya Reddy,shreya.reddy760@proton.me,+919717583927,24,35,14,65.0,1.2,Paid Social,AI & ML Engineering,Bachelor's Non-CS,Working Professional,Tier 1,Weekend,No,organic_seo
+LD-90-1014,2026-12-10,Aditya Gupta,aditya.gupta153@gmail.com,+919417280137,20,24,13,34.0,0.1,Organic Search,Data Analytics,Bachelor's CS/IT,Career Switcher,,Weekend,No,career_switch_2026
+LD-90-1020,2026-12-10,Rahul Patel,rahul.patel214@yahoo.com,+919978120215,34,44,21,27.0,0.5,Organic Search,Full-Stack Web,Bachelor's Non-CS,Career Switcher,Tier 2,Weekend,No,campus_drive
+LD-90-1037,2026-12-10,Rohan Sharma,rohan.sharma198@outlook.com,+919539871966,23,37,10,104.0,0.3,Organic Search,Data Analytics,Bachelor's Non-CS,Career Switcher,Tier 3,Weekend,No,campus_drive
+LD-90-1041,2026-12-10,Aarav Rao,aarav.rao122@yahoo.com,+919989207000,25,30,14,183.0,2.5,Referral,Data Analytics,Bachelor's CS/IT,Career Switcher,Tier 2,Weekend,No,brand_awareness
+LD-90-1047,2026-12-10,Riya Mehta,riya.mehta191@yahoo.com,+919608722122,20,43,19,106.0,0.7,Campus/Webinar,Data Analytics,Diploma / Student,Fresh Graduate,Tier 1,Weekday Morning,No,career_switch_2026
+LD-90-1052,2026-12-10,Tanvi Joshi,tanvi.joshi555@yahoo.com,+919819972883,18,24,11,95.0,0.7,Campus/Webinar,Data Analytics,Bachelor's Non-CS,Working Professional,Tier 2,Weekday Evening,No,brand_awareness
+LD-90-1062,2026-12-10,Rahul Iyer,rahul.iyer791@gmail.com,+919337963167,25,10,19,98.0,0.0,Paid Social,AI & ML Engineering,Diploma / Student,Fresh Graduate,Tier 2,Weekend,No,alumni_ref
+LD-90-1071,2026-12-10,Nikhil Mehta,nikhil.mehta844@yahoo.com,+919501348587,24,32,9,38.0,0.0,Paid Social,Data Analytics,Bachelor's CS/IT,Fresh Graduate,Tier 3,Weekday Evening,No,brand_awareness
+LD-90-1081,2026-12-10,Sneha Nair,sneha.nair148@outlook.com,+919654637026,26,25,11,113.0,1.7,Referral,Full-Stack Web,Bachelor's CS/IT,Career Switcher,Tier 2,Weekend,Yes,career_switch_2026
+LD-90-1046,2026-12-11,Rahul Mehta,rahul.mehta106@proton.me,+919375950208,18,18,13,169.0,2.3,Campus/Webinar,AI & ML Engineering,Master's,Working Professional,Tier 2,Weekend,No,campus_drive
+LD-90-1082,2026-12-11,Aditya Verma,aditya.verma599@yahoo.com,+919622903303,28,27,18,130.0,0.6,Paid Social,Data Analytics,Bachelor's Non-CS,Fresh Graduate,Tier 1,Weekend,No,campus_drive
+LD-90-1085,2026-12-11,Ananya Joshi,ananya.joshi29@yahoo.com,+919406948749,21,27,7,67.0,0.4,Organic Search,Data Analytics,Diploma / Student,Career Switcher,Tier 2,Weekend,Yes,campus_drive
+LD-90-1096,2026-12-11,Shreya Sharma,shreya.sharma346@proton.me,+919295828424,23,37,9,98.0,1.4,Organic Search,Data Analytics,Bachelor's Non-CS,Working Professional,Tier 2,Weekday Morning,No,career_switch_2026
+LD-90-1104,2026-12-11,Divya Kapoor,divya.kapoor607@outlook.com,+919149831134,25,30,16,38.0,0.0,Paid Social,AI & ML Engineering,Bachelor's Non-CS,Final-Year Student,Tier 1,Weekend,Yes,career_switch_2026
+LD-90-1107,2026-12-11,Priya Rao,priya.rao658@proton.me,+919592006158,26,32,20,116.0,0.4,Campus/Webinar,Cloud & DevOps,Master's,Fresh Graduate,Tier 3,Weekend,No,career_switch_2026
+LD-90-1008,2026-12-12,Nikhil Reddy,test.user@mailinator.com,+919873488670,19,27,9,90.0,1.4,Paid Social,Data Analytics,Master's,Final-Year Student,Tier 2,Weekday Evening,Yes,campus_drive
+LD-90-1036,2026-12-12,Ananya Choudhary,ananya.choudhary723@gmail.com,+919500442870,24,38,16,138.0,5.9,Paid Social,Cloud & DevOps,Bachelor's CS/IT,Working Professional,Tier 1,Weekday Evening,Yes,campus_drive
+LD-90-1039,2026-12-12,Aditya Patel,aditya.patel378@proton.me,+919625469440,33,15,11,91.0,1.5,Walk-in,Data Analytics,Bachelor's CS/IT,Fresh Graduate,Tier 2,Self-Paced + Mentor,Yes,alumni_ref
+LD-90-1040,2026-12-12,Shreya Mehta,shreya.mehta76@proton.me,+919746608408,26,22,8,130.0,0.1,Paid Social,Cloud & DevOps,Bachelor's CS/IT,Final-Year Student,Tier 2,Weekday Evening,No,brand_awareness
+LD-90-1043,2026-12-12,Arjun Kulkarni,arjun.kulkarni97@gmail.com,+919331979518,27,45,19,114.0,0.2,Paid Social,Full-Stack Web,Master's,Fresh Graduate,Tier 2,Weekend,Yes,campus_drive
+LD-90-1048,2026-12-12,Rahul Choudhary,rahul.choudhary729@gmail.com,+919504865922,27,22,20,15.0,3.0,Paid Social,Data Analytics,Bachelor's Non-CS,Working Professional,Tier 3,Weekend,No,career_switch_2026
+LD-90-1055,2026-12-12,Nikhil Choudhary,nikhil.choudhary791@yahoo.com,+919748547281,22,20,7,67.0,1.4,Referral,Data Analytics,Master's,Working Professional,Tier 3,Weekday Evening,Yes,career_switch_2026
+LD-90-1061,2026-12-12,Manish Joshi,manish.joshi200@proton.me,+919512603075,21,20,12,70.0,0.3,Paid Social,AI & ML Engineering,Bachelor's Non-CS,Fresh Graduate,Tier 1,Weekend,Yes,campus_drive
+LD-90-1094,2026-12-12,Manish Gupta,manish.gupta803@outlook.com,+919185471799,29,21,15,161.0,0.5,Paid Social,Full-Stack Web,Bachelor's CS/IT,Final-Year Student,Tier 2,Weekday Evening,Yes,career_switch_2026
+LD-90-1105,2026-12-12,Neha Rao,neha.rao277@gmail.com,+919480493368,22,24,21,93.0,0.1,Paid Social,Full-Stack Web,Bachelor's CS/IT,Final-Year Student,Tier 1,Weekday Evening,No,career_switch_2026
+LD-90-1108,2026-12-12,Pranav Patel,pranav.patel169@outlook.com,+919122076571,26,23,22,67.0,0.9,Paid Social,Full-Stack Web,Diploma / Student,Career Switcher,Tier 2,Weekend,No,career_switch_2026
+LD-90-1018,2026-12-13,Nikhil Nair,nikhil.nair635@gmail.com,+919147929465,27,30,18,134.0,1.3,Paid Social,Data Analytics,Diploma / Student,Fresh Graduate,Tier 2,Weekday Morning,Yes,alumni_ref
+LD-90-1045,2026-12-13,Riya Verma,riya.verma528@proton.me,+919105060523,28,32,8,79.0,1.9,Campus/Webinar,Cloud & DevOps,Bachelor's CS/IT,Final-Year Student,Tier 3,Weekday Evening,Yes,alumni_ref
+LD-90-1056,2026-12-13,Rahul Sharma,rahul.sharma784@yahoo.com,+919270095915,25,16,8,82.0,0.2,Organic Search,Data Analytics,Master's,Final-Year Student,Tier 1,Self-Paced + Mentor,No,alumni_ref
+LD-90-1058,2026-12-13,Neha Joshi,neha.joshi979@yahoo.com,+919936127236,23,28,14,113.0,0.3,Organic Search,Data Analytics,Bachelor's CS/IT,Career Switcher,Tier 1,Weekend,Yes,alumni_ref
+LD-90-1093,2026-12-13,Priya Nair,priya.nair245@gmail.com,+919613378251,32,32,15,191.0,2.5,Referral,Data Analytics,Master's,Working Professional,Tier 2,Weekday Morning,Yes,campus_drive
+LD-90-1111,2026-12-13,Riya Kapoor,riya.kapoor45@proton.me,+919987365290,23,45,18,8.0,1.0,Organic Search,Full-Stack Web,Bachelor's CS/IT,Career Switcher,Tier 2,Weekday Morning,Yes,campus_drive
+LD-90-1005,2026-12-14,Aarav Das,aarav.das850@yahoo.com,+919640481446,27,36,12,96.0,0.8,Organic Search,Data Analytics,Master's,Fresh Graduate,Tier 2,Weekend,Yes,alumni_ref
+LD-90-1006,2026-12-14,Vikram Nair,vikram.nair744@outlook.com,+919556769320,84,28,12,165.0,1.8,Paid Social,AI & ML Engineering,Bachelor's Non-CS,Fresh Graduate,Tier 3,Weekday Morning,No,career_switch_2026
+LD-90-1015,2026-12-14,Shreya Gupta,shreya.gupta348@proton.me,+919207320322,22,36,17,100.0,0.1,Paid Social,Data Analytics,Bachelor's Non-CS,Final-Year Student,Tier 2,Weekend,Yes,brand_awareness
+LD-90-1026,2026-12-14,Divya Kulkarni,divya.kulkarni997@yahoo.com,+919912097426,29,10,9,98.0,1.0,Organic Search,AI & ML Engineering,Bachelor's CS/IT,Career Switcher,Tier 1,Weekday Morning,Yes,brand_awareness
+LD-90-1049,2026-12-14,Pranav Rao,pranav.rao90@gmail.com,+919110321033,29,30,19,42.0,0.8,Paid Social,Data Analytics,Bachelor's Non-CS,Fresh Graduate,Tier 2,Weekday Evening,Yes,career_switch_2026
+LD-90-1092,2026-12-14,Vikram Singh,vikram.singh897@yahoo.com,+919482796334,23,45,9,137.0,0.1,Organic Search,AI & ML Engineering,Bachelor's CS/IT,Final-Year Student,Tier 2,Weekday Morning,Yes,alumni_ref
+LD-90-1095,2026-12-14,Pooja Das,pooja.das546@proton.me,+919201793569,19,21,12,81.0,1.1,Paid Social,AI & ML Engineering,Bachelor's Non-CS,Fresh Graduate,Tier 1,Weekend,Yes,brand_awareness
+LD-90-1100,2026-12-14,Shreya Nair,shreya.nair750@yahoo.com,+919942033007,19,16,17,57.0,2.6,Campus/Webinar,Cloud & DevOps,Bachelor's CS/IT,Working Professional,Tier 2,Weekday Evening,Yes,campus_drive
+LD-90-1113,2026-12-14,Kavya Kapoor,kavya.kapoor155@outlook.com,+919138353869,30,32,8,72.0,0.8,Paid Social,Data Analytics,Bachelor's CS/IT,Fresh Graduate,Tier 2,Weekday Morning,Yes,campus_drive
+LD-90-1023,2026-12-15,Kavya Rao,kavya.rao433@gmail.com,+919948152976,31,13,10,172.0,0.7,Organic Search,Cloud & DevOps,Bachelor's Non-CS,Working Professional,Tier 1,Weekday Evening,Yes,organic_seo
+LD-90-1031,2026-12-15,Ishita Joshi,ishita.joshi101@outlook.com,+919366753968,25,32,17,144.0,0.5,Organic Search,AI & ML Engineering,Diploma / Student,Final-Year Student,Tier 3,Weekend,Yes,organic_seo
+LD-90-1038,2026-12-15,Ishita Bhat,ishita.bhat782@proton.me,+919738061852,35,19,9,93.0,1.1,Walk-in,Full-Stack Web,Diploma / Student,Fresh Graduate,Tier 2,Weekday Evening,No,alumni_ref
+LD-90-1066,2026-12-15,Ananya Kapoor,ananya.kapoor353@gmail.com,+919793832009,22,11,8,83.0,0.4,Paid Social,Full-Stack Web,Bachelor's CS/IT,Final-Year Student,Tier 3,Weekend,Yes,alumni_ref
+LD-90-1068,2026-12-15,Sneha Gupta,sneha.gupta818@yahoo.com,+919989609825,29,32,16,65.0,0.2,Campus/Webinar,Data Analytics,Bachelor's Non-CS,Final-Year Student,Tier 1,Weekday Morning,Yes,brand_awareness
+LD-90-1115,2026-12-15,Sneha Sharma,sneha.sharma121@yahoo.com,+919504500859,27,11,20,136.0,4.2,Paid Social,AI & ML Engineering,Bachelor's Non-CS,Working Professional,Tier 1,Self-Paced + Mentor,Yes,brand_awareness
+LD-90-1007,2026-12-16,Nikhil Joshi,nikhil.joshi468@gmail.com,+919890087288,32,31,7,78.0,3.0,Paid Social,Data Analytics,Bachelor's CS/IT,Working Professional,Tier 2,Self-Paced + Mentor,Yes,campus_drive
+LD-90-1019,2026-12-16,Riya Kapoor,aarav.das850@yahoo.com,+919640481446,25,31,21,86.0,0.2,Paid Social,Full-Stack Web,Master's,Final-Year Student,Tier 3,Weekday Evening,No,alumni_ref
+LD-90-1027,2026-12-16,Priya Joshi,priya.joshi983@yahoo.com,+919669088584,21,26,19,79.0,2.3,Referral,Full-Stack Web,Bachelor's CS/IT,Working Professional,Tier 3,Weekend,Yes,organic_seo
+LD-90-1053,2026-12-16,Vikram Mehta,vikram.mehta615@yahoo.com,+919365228631,33,40,23,34.0,0.9,Organic Search,AI & ML Engineering,Bachelor's CS/IT,Career Switcher,Tier 2,Weekday Morning,Yes,career_switch_2026
+LD-90-1016,2027-01-17,Manish Verma,manish.verma97@proton.me,+919803631723,28,40,18,104.0,0.2,Campus/Webinar,Data Analytics,Bachelor's Non-CS,Career Switcher,Tier 2,Weekday Morning,Yes,career_switch_2026
